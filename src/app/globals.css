@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
+    --background: 0 0% 100%;
+    --foreground: 220 14% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 14% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 14% 10%;
+    --primary: 174 72% 40%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 30 20% 96%;
+    --secondary-foreground: 220 14% 10%;
+    --muted: 30 20% 96%;
+    --muted-foreground: 220 9% 46%;
+    --accent: 174 72% 40%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 90%;
+    --input: 220 13% 90%;
+    --ring: 174 72% 40%;
+    --radius: 0.75rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ivory text-charcoal-900 antialiased;
+    font-family: var(--font-inter);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    @apply bg-brand-200 text-brand-900;
+  }
+}
+
+@layer components {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 xl:px-16 2xl:px-24;
+  }
+
+  .section-py {
+    @apply py-20 sm:py-24 lg:py-32;
+  }
+
+  .glass {
+    @apply bg-white/80 backdrop-blur-xl backdrop-saturate-150;
+  }
+
+  .glass-dark {
+    @apply bg-charcoal-950/80 backdrop-blur-xl backdrop-saturate-150;
+  }
+
+  .gradient-mesh {
+    background:
+      radial-gradient(ellipse at 20% 30%, rgba(20,184,166,0.08) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 70%, rgba(245,158,11,0.05) 0%, transparent 50%),
+      radial-gradient(ellipse at 50% 50%, rgba(15,118,110,0.03) 0%, transparent 60%);
+  }
+
+  .gradient-hero {
+    background:
+      linear-gradient(135deg, #0f766e 0%, #115e59 40%, #134e4a 100%);
+  }
+
+  .gradient-subtle {
+    background:
+      linear-gradient(180deg, #faf9f7 0%, #f5f3ef 100%);
+  }
+
+  .card-elevated {
+    @apply bg-white rounded-2xl shadow-soft border border-charcoal-100/60;
+  }
+
+  .card-interactive {
+    @apply bg-white rounded-2xl shadow-soft border border-charcoal-100/60 transition-all duration-300 ease-expo-out;
+  }
+
+  .card-interactive:hover {
+    @apply shadow-lift -translate-y-1 border-brand-200/40;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-brand-600 text-white font-medium text-body-sm rounded-xl
+           transition-all duration-300 ease-expo-out shadow-medium hover:shadow-lift hover:bg-brand-700 hover:-translate-y-0.5
+           focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 focus:ring-offset-ivory;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white text-charcoal-800 font-medium text-body-sm rounded-xl
+           transition-all duration-300 ease-expo-out shadow-soft border border-charcoal-200
+           hover:shadow-medium hover:border-brand-300 hover:text-brand-700;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 text-charcoal-600 font-medium text-body-sm rounded-xl
+           transition-all duration-300 ease-expo-out hover:bg-charcoal-100 hover:text-charcoal-900;
+  }
+
+  .heading-gradient {
+    @apply bg-gradient-to-br from-charcoal-900 via-charcoal-800 to-charcoal-700 bg-clip-text text-transparent;
+  }
+
+  .heading-gradient-light {
+    @apply bg-gradient-to-br from-white via-brand-50 to-brand-100 bg-clip-text text-transparent;
+  }
+
+  .divider-dotted {
+    @apply w-full h-px bg-gradient-to-r from-transparent via-charcoal-200 to-transparent;
+  }
+}
+
+@layer utilities {
+  .animation-delay-100 { animation-delay: 100ms; }
+  .animation-delay-200 { animation-delay: 200ms; }
+  .animation-delay-300 { animation-delay: 300ms; }
+  .animation-delay-400 { animation-delay: 400ms; }
+  .animation-delay-500 { animation-delay: 500ms; }
+  .animation-delay-600 { animation-delay: 600ms; }
+  .animation-delay-700 { animation-delay: 700ms; }
+}
