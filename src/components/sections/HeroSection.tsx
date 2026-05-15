@@ -20,17 +20,17 @@ export default function HeroSection() {
           {/* Left: Text */}
           <div>
             <motion.div initial={{ opacity:0,y:20 }} animate={{ opacity:1,y:0 }} transition={{ duration:0.7,ease:[0.16,1,0.3,1] }} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 mb-8">
-              <span className="w-2 h-2 rounded-full bg-brand-400 animate-pulse"/>
-              <span className="text-sm font-medium text-brand-100">1 Crore+ Consultations Across 25+ States</span>
+              <span className="w-2 h-2 rounded-full bg-ms-orange animate-pulse"/>
+              <span className="text-sm font-medium text-white/90">1 Crore+ Consultations Across 25+ States</span>
             </motion.div>
-            <motion.h1 initial={{ opacity:0,y:30 }} animate={{ opacity:1,y:0 }} transition={{ duration:0.8,delay:0.15,ease:[0.16,1,0.3,1] }} className="text-4xl sm:text-5xl lg:text-[3.5rem] xl:text-[4rem] font-bold text-white leading-[1.1] tracking-tight mb-6">
-              Healthcare that reaches <span className="text-brand-300">every Indian</span>, wherever they are
+            <motion.h1 initial={{ opacity:0,y:30 }} animate={{ opacity:1,y:0 }} transition={{ duration:0.8,delay:0.15,ease:[0.16,1,0.3,1] }} className="font-cano text-4xl sm:text-5xl lg:text-[3.5rem] xl:text-[4rem] font-bold text-white leading-[1.1] tracking-tight mb-6">
+              Healthcare that reaches <span className="text-ms-orange">every Indian</span>, wherever they are
             </motion.h1>
-            <motion.p initial={{ opacity:0,y:24 }} animate={{ opacity:1,y:0 }} transition={{ duration:0.8,delay:0.3,ease:[0.16,1,0.3,1] }} className="text-lg sm:text-xl text-brand-100/80 leading-relaxed max-w-xl mb-10">
+            <motion.p initial={{ opacity:0,y:24 }} animate={{ opacity:1,y:0 }} transition={{ duration:0.8,delay:0.3,ease:[0.16,1,0.3,1] }} className="text-lg sm:text-xl text-white/80 leading-relaxed max-w-xl mb-10">
               India's integrated digital healthcare platform. Trained nurses, experienced doctors, and telemedicine — connected through phygital e-clinics in rural and semi-urban India.
             </motion.p>
             <motion.div initial={{ opacity:0,y:20 }} animate={{ opacity:1,y:0 }} transition={{ duration:0.7,delay:0.5,ease:[0.16,1,0.3,1] }} className="flex flex-col sm:flex-row gap-4">
-              <Link href="/contact/" className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-white text-brand-700 font-semibold rounded-2xl hover:bg-brand-50 transition-all duration-300 shadow-lift">
+              <Link href="/contact/" className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-ms-orange text-white font-semibold rounded-2xl hover:bg-ms-orange/90 transition-all duration-300 shadow-lift">
                 Book a Consultation <ArrowRight className="w-4 h-4"/>
               </Link>
               <Link href="/how-it-works/" className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-white/10 backdrop-blur-sm text-white font-medium rounded-2xl border border-white/20 hover:bg-white/20 transition-all duration-300">
@@ -95,11 +95,11 @@ export default function HeroSection() {
             </motion.div>
             <motion.div animate={{ y: [0,8,0] }} transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }} className="absolute -bottom-2 -left-8 bg-white rounded-2xl rounded-tl-sm px-4 py-3 shadow-lg border border-charcoal-100/50">
               <div className="flex items-center gap-2">
-                <MessageCircle className="w-4 h-4 text-brand-500"/>
+                <MessageCircle className="w-4 h-4 text-ms-green"/>
                 <span className="text-xs font-semibold text-charcoal-800">17 Languages Supported</span>
               </div>
             </motion.div>
-            <motion.div animate={{ y: [0,-6,0] }} transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }} className="absolute top-1/2 -right-12 bg-brand-600 text-white rounded-full px-4 py-2 shadow-lg">
+            <motion.div animate={{ y: [0,-6,0] }} transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }} className="absolute top-1/2 -right-12 bg-ms-green text-white rounded-full px-4 py-2 shadow-lg">
               <span className="text-xs font-bold">300+ Doctors Online</span>
             </motion.div>
           </motion.div>

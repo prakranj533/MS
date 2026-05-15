@@ -38,11 +38,11 @@ export default function Footer() {
               India's integrated digital healthcare platform. Bringing accessible, affordable, reliable care to every corner of Bharat through virtual OPD and phygital e-clinics.
             </p>
             <div className="flex items-center gap-3">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-brand-900/40 text-brand-300 text-xs font-medium border border-brand-800/30">
-                <span className="w-1.5 h-1.5 rounded-full bg-brand-400 animate-pulse" />
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-ms-darkblue/40 text-ms-lightblue text-xs font-medium border border-ms-darkblue/30">
+                <span className="w-1.5 h-1.5 rounded-full bg-ms-orange animate-pulse" />
                 1 Cr+ Consultations
               </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-brand-900/40 text-brand-300 text-xs font-medium border border-brand-800/30">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-ms-darkblue/40 text-ms-lightblue text-xs font-medium border border-ms-darkblue/30">
                 25+ States
               </span>
             </div>
@@ -70,15 +70,15 @@ export default function Footer() {
             <h4 className="text-xs font-semibold uppercase tracking-wider text-charcoal-500 mb-4">Contact</h4>
             <div className="space-y-3">
               <div className="flex items-start gap-3 text-sm text-charcoal-400">
-                <MapPin className="w-4 h-4 mt-0.5 text-brand-400 shrink-0" />
+                <MapPin className="w-4 h-4 mt-0.5 text-ms-orange shrink-0" />
                 <span>Bengaluru, Karnataka, India</span>
               </div>
               <div className="flex items-center gap-3 text-sm text-charcoal-400">
-                <Phone className="w-4 h-4 text-brand-400 shrink-0" />
+                <Phone className="w-4 h-4 text-ms-orange shrink-0" />
                 <span>1800-XXX-XXXX</span>
               </div>
               <div className="flex items-center gap-3 text-sm text-charcoal-400">
-                <Mail className="w-4 h-4 text-brand-400 shrink-0" />
+                <Mail className="w-4 h-4 text-ms-orange shrink-0" />
                 <span>hello@m-swasth.in</span>
               </div>
             </div>

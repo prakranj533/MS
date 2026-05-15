@@ -12,15 +12,15 @@ const steps = [
 
 export default function HowItWorks() {
   return (
-    <section className="relative overflow-hidden section-py px-4 sm:px-6 lg:px-8 xl:px-16 bg-brand-900">
+    <section className="relative overflow-hidden section-py px-4 sm:px-6 lg:px-8 xl:px-16 bg-ms-darkblue">
       {/* Soft glow */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-brand-700/20 rounded-full blur-[120px]"/>
 
       <div className="relative z-10 max-w-[1440px] mx-auto">
         <motion.div initial={{ opacity:0,y:20 }} whileInView={{ opacity:1,y:0 }} viewport={{ once:true,margin:"-80px" }} transition={{ duration:0.6,ease:[0.16,1,0.3,1] }} className="text-center mb-16">
-          <span className="text-sm font-semibold text-brand-300 tracking-wide uppercase">How It Works</span>
-          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-white leading-tight tracking-tight">Care in 4 simple steps</h2>
-          <p className="mt-4 text-brand-200/70 text-lg max-w-xl mx-auto">From walking into a clinic to receiving treatment — seamless, digital, human.</p>
+          <span className="text-sm font-semibold text-ms-orange tracking-wide uppercase">How It Works</span>
+          <h2 className="font-cano mt-3 text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-white leading-tight tracking-tight">Care in 4 simple steps</h2>
+          <p className="mt-4 text-ms-lightblue/80 text-lg max-w-xl mx-auto">From walking into a clinic to receiving treatment — seamless, digital, human.</p>
         </motion.div>
 
         {/* Timeline */}
@@ -105,7 +105,7 @@ export default function HowItWorks() {
                     damping: 20,
                     delay: i * 1.2,
                   }}
-                  className="w-20 h-20 rounded-full bg-brand-700 border-[3px] border-brand-400 flex items-center justify-center shadow-[0_0_20px_rgba(52,211,153,0.25)] z-10 mb-6"
+                  className="w-20 h-20 rounded-full bg-ms-darkblue border-[3px] border-ms-orange flex items-center justify-center shadow-[0_0_20px_rgba(243,115,37,0.25)] z-10 mb-6"
                 >
                   <span className="text-2xl font-bold text-white">{num}</span>
                 </motion.div>
@@ -124,9 +124,9 @@ export default function HowItWorks() {
                   whileInView={{ scale: 1, opacity: 1 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.4, delay: i * 1.2 + 0.55, ease: [0.16, 1, 0.3, 1] }}
-                  className="w-12 h-12 rounded-2xl bg-brand-50 flex items-center justify-center mb-4"
+                  className="w-12 h-12 rounded-2xl bg-ms-lightblue/30 flex items-center justify-center mb-4"
                 >
-                  <Icon className="w-6 h-6 text-brand-600"/>
+                  <Icon className="w-6 h-6 text-ms-darkblue"/>
                 </motion.div>
                 <h3 className="text-lg font-semibold text-charcoal-900 mb-2">{title}</h3>
                 <p className="text-sm text-charcoal-600 leading-relaxed">{desc}</p>

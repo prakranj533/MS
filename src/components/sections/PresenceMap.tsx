@@ -19,16 +19,16 @@ export default function PresenceMap() {
           {/* Left: Text + Stats */}
           <div>
             <motion.div initial={{ opacity:0,y:20 }} whileInView={{ opacity:1,y:0 }} viewport={{ once:true,margin:"-80px" }} transition={{ duration:0.6,ease:[0.16,1,0.3,1] }}>
-              <span className="text-sm font-semibold text-brand-600 tracking-wide uppercase">Our Presence</span>
-              <h2 className="mt-3 text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-charcoal-900 leading-tight tracking-tight">We are in every corner of the country</h2>
+              <span className="text-sm font-semibold text-ms-orange tracking-wide uppercase">Our Presence</span>
+              <h2 className="font-cano mt-3 text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-ms-darkblue leading-tight tracking-tight">We are in every corner of the country</h2>
               <p className="mt-4 text-charcoal-600 text-lg max-w-lg">From Kashmir to Kanyakumari, M-Swasth e-clinics bring specialist care to India's most underserved communities.</p>
             </motion.div>
 
             <div className="mt-10 grid grid-cols-2 gap-4">
               {highlights.map(({ icon:Icon, label, sub }, i) => (
                 <motion.div key={label} initial={{ opacity:0,y:16 }} whileInView={{ opacity:1,y:0 }} viewport={{ once:true }} transition={{ duration:0.5,delay:i*0.1,ease:[0.16,1,0.3,1] }} className="flex items-center gap-4 p-4 rounded-2xl bg-white shadow-soft border border-charcoal-100/40">
-                  <div className="w-12 h-12 rounded-2xl bg-brand-50 flex items-center justify-center shrink-0">
-                    <Icon className="w-6 h-6 text-brand-600"/>
+                  <div className="w-12 h-12 rounded-2xl bg-ms-lightblue/30 flex items-center justify-center shrink-0">
+                    <Icon className="w-6 h-6 text-ms-darkblue"/>
                   </div>
                   <div>
                     <p className="text-lg font-bold text-charcoal-900">{label}</p>

@@ -9,7 +9,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        'ms-darkblue': '#203e79',
+        'ms-orange': '#f37325',
+        'ms-green': '#39b54a',
+        'ms-lightblue': '#79a2d5',
         brand: {
+          DEFAULT: '#203e79',
           50: '#f0fdfa',
           100: '#ccfbf1',
           200: '#99f6e4',
@@ -49,9 +54,10 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ['var(--font-inter)', 'system-ui', 'sans-serif'],
-        body: ['var(--font-inter)', 'system-ui', 'sans-serif'],
-        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
+        cano: ['Cano', 'Montserrat', 'sans-serif'],
+        display: ['var(--font-montserrat)', 'var(--font-cano)', 'system-ui', 'sans-serif'],
+        body: ['var(--font-montserrat)', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-montserrat)', 'system-ui', 'sans-serif'],
       },
       fontSize: {
         'display-xl': ['clamp(3rem, 6vw, 5.5rem)', { lineHeight: '1.05', letterSpacing: '-0.03em' }],

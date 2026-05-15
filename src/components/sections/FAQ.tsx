@@ -19,8 +19,8 @@ export default function FAQ() {
       <div className="max-w-[1440px] mx-auto">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16">
           <motion.div initial={{ opacity:0,y:20 }} whileInView={{ opacity:1,y:0 }} viewport={{ once:true }} transition={{ duration:0.6,ease:[0.16,1,0.3,1] }} className="lg:col-span-4">
-            <span className="text-sm font-semibold text-brand-600 tracking-wide uppercase">FAQ</span>
-            <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-charcoal-900 leading-tight tracking-tight">Common questions</h2>
+            <span className="text-sm font-semibold text-ms-orange tracking-wide uppercase">FAQ</span>
+            <h2 className="font-cano mt-3 text-3xl sm:text-4xl font-bold text-ms-darkblue leading-tight tracking-tight">Common questions</h2>
             <p className="mt-4 text-charcoal-600">Everything you need to know about accessing care with M-Swasth.</p>
             <Link href="/faq/" className="btn-secondary mt-8">View All FAQs <ArrowRight className="w-4 h-4"/></Link>
           </motion.div>
@@ -29,7 +29,7 @@ export default function FAQ() {
               <motion.div key={i} initial={{ opacity:0,y:12 }} whileInView={{ opacity:1,y:0 }} viewport={{ once:true }} transition={{ duration:0.4,delay:i*0.05,ease:[0.16,1,0.3,1] }} className="bg-white rounded-[1.25rem] shadow-soft border border-charcoal-100/40 overflow-hidden">
                 <button onClick={()=>setOpen(open===i?null:i)} className="w-full flex items-center justify-between p-6 text-left">
                   <span className="font-semibold text-charcoal-900 pr-4">{q}</span>
-                  {open===i? <Minus className="w-5 h-5 text-brand-600 shrink-0"/> : <Plus className="w-5 h-5 text-charcoal-400 shrink-0"/>}
+                  {open===i? <Minus className="w-5 h-5 text-ms-darkblue shrink-0"/> : <Plus className="w-5 h-5 text-charcoal-400 shrink-0"/>}
                 </button>
                 <AnimatePresence>
                   {open===i && (

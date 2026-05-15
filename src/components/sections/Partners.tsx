@@ -10,8 +10,8 @@ export default function Partners() {
     <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 xl:px-16 bg-charcoal-50/40">
       <div className="max-w-[1440px] mx-auto">
         <motion.div initial={{ opacity:0,y:20 }} whileInView={{ opacity:1,y:0 }} viewport={{ once:true }} transition={{ duration:0.6,ease:[0.16,1,0.3,1] }} className="text-center mb-12">
-          <span className="text-sm font-semibold text-brand-600 tracking-wide uppercase">Partners & Collaborators</span>
-          <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-charcoal-900 tracking-tight">Trusted by institutions across India</h2>
+          <span className="text-sm font-semibold text-ms-orange tracking-wide uppercase">Partners & Collaborators</span>
+          <h2 className="font-cano mt-3 text-2xl sm:text-3xl font-bold text-ms-darkblue tracking-tight">Trusted by institutions across India</h2>
         </motion.div>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 lg:gap-6">
           {partners.map((p,i)=> (

@@ -98,15 +98,15 @@ export default function PlatformSection() {
           {/* Right: Features */}
           <div>
             <motion.div initial={{ opacity:0,y:20 }} whileInView={{ opacity:1,y:0 }} viewport={{ once:true,margin:"-80px" }} transition={{ duration:0.6,ease:[0.16,1,0.3,1] }}>
-              <span className="text-sm font-semibold text-brand-600 tracking-wide uppercase">The Platform</span>
-              <h2 className="mt-3 text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-charcoal-900 leading-tight tracking-tight">Leave the healthcare headaches to us</h2>
+              <span className="text-sm font-semibold text-ms-orange tracking-wide uppercase">The Platform</span>
+              <h2 className="font-cano mt-3 text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-ms-darkblue leading-tight tracking-tight">Leave the healthcare headaches to us</h2>
               <p className="mt-4 text-charcoal-600 text-lg max-w-lg">Our platform handles the complexity — so patients, nurses, and doctors can focus on what matters: better health outcomes.</p>
             </motion.div>
             <div className="mt-10 grid sm:grid-cols-2 gap-4">
               {features.map(({ icon:Icon, title, desc }, i) => (
                 <motion.div key={title} initial={{ opacity:0,y:16 }} whileInView={{ opacity:1,y:0 }} viewport={{ once:true }} transition={{ duration:0.5,delay:i*0.08,ease:[0.16,1,0.3,1] }} className="flex gap-4 p-4 rounded-2xl hover:bg-white hover:shadow-soft transition-all duration-300">
-                  <div className="w-11 h-11 rounded-2xl bg-brand-50 flex items-center justify-center shrink-0">
-                    <Icon className="w-5 h-5 text-brand-600"/>
+                  <div className="w-11 h-11 rounded-2xl bg-ms-lightblue/30 flex items-center justify-center shrink-0">
+                    <Icon className="w-5 h-5 text-ms-darkblue"/>
                   </div>
                   <div>
                     <h3 className="text-sm font-semibold text-charcoal-900 mb-1">{title}</h3>

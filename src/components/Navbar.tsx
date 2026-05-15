@@ -50,15 +50,15 @@ export default function Navbar() {
 
             <div className="hidden lg:flex items-center gap-1">
               {navLinks.map((link) => (
-                <Link key={link.label} href={link.href} className={`px-3 py-2 rounded-lg text-sm font-medium transition-colors duration-300 ${scrolled ? "text-charcoal-600 hover:text-brand-700 hover:bg-brand-50" : "text-white/80 hover:text-white hover:bg-white/10"}`}>
+                <Link key={link.label} href={link.href} className={`px-3 py-2 rounded-lg text-sm font-medium transition-colors duration-300 ${scrolled ? "text-charcoal-600 hover:text-ms-darkblue hover:bg-ms-darkblue/10" : "text-white/80 hover:text-white hover:bg-white/10"}`}>
                   {link.label}
                 </Link>
               ))}
             </div>
 
             <div className="hidden lg:flex items-center gap-3">
-              <Link href="/contact/" className={`text-sm font-medium px-4 py-2 rounded-xl transition-all duration-300 ${scrolled ? "text-charcoal-700 hover:text-brand-700 hover:bg-brand-50" : "text-white/90 hover:text-white hover:bg-white/10"}`}>Contact</Link>
-              <Link href="/contact/" className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all duration-300 ${scrolled ? "bg-brand-600 text-white hover:bg-brand-700 shadow-medium hover:shadow-lift" : "bg-white text-brand-700 hover:bg-brand-50 shadow-soft"}`}>Book Consultation</Link>
+              <Link href="/contact/" className={`text-sm font-medium px-4 py-2 rounded-xl transition-all duration-300 ${scrolled ? "text-charcoal-700 hover:text-ms-darkblue hover:bg-ms-darkblue/10" : "text-white/90 hover:text-white hover:bg-white/10"}`}>Contact</Link>
+              <Link href="/contact/" className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all duration-300 ${scrolled ? "bg-ms-darkblue text-white hover:bg-ms-darkblue/90 shadow-medium hover:shadow-lift" : "bg-ms-orange text-white hover:bg-ms-orange/90 shadow-soft"}`}>Book Consultation</Link>
             </div>
 
             <button
@@ -85,7 +85,7 @@ export default function Navbar() {
                 </div>
                 <div className="flex flex-col gap-1">
                   {navLinks.map((link) => (
-                    <Link key={link.label} href={link.href} onClick={() => setMobileOpen(false)} className="px-3 py-3 rounded-xl text-base text-charcoal-700 hover:text-brand-700 hover:bg-brand-50 transition-colors">{link.label}</Link>
+                    <Link key={link.label} href={link.href} onClick={() => setMobileOpen(false)} className="px-3 py-3 rounded-xl text-base text-charcoal-700 hover:text-ms-darkblue hover:bg-ms-darkblue/10 transition-colors">{link.label}</Link>
                   ))}
                 </div>
                 <div className="mt-auto pt-6">
